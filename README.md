@@ -12,7 +12,7 @@ SheGuard is an integrated women's safety platform designed for hackathons and wo
 - **Crime heatmap** showing safe and unsafe areas in Vijaywada
 - **User privacy controls** keeping personal incidents private while contributing to public safety data
 - **Admin dashboard** for safety officials to monitor incidents and coordinate responses
-- **Multi-device support** accessible from any connected device on the network
+- **Multi-device support** accesible from any connected device on the network
 
 ---
 
